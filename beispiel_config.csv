@@ -1,0 +1,4 @@
+TABNAME;DELTA_METHOD;DELTA_FIELD;VIEW_NAME;LABEL
+ZORDERS;cdc;;;Extraktion Auftraege
+ZLOG_EVENTS;by_element;CHANGED_AT;;Extraktion Ereignislog
+ZPLANT_INFO;full;;;Extraktion Werksdaten
