@@ -1,0 +1,18 @@
+1. Wunschtraum:
+- Generische Schnittstelle, die beliebiges Programm ausführt und generisches JSON der berechneten Daten zurückgibt (zB. für BW)
+
+
+2. MDX-Schnittstelle für BW soll sich angeschaut werden
+
+
+3. Use Case:
+- Analyse Programm 
+Input Z-Report (SAP-Reports)
+Daraus ergibt sich:
+-> folgende Tabellen müssen geladen
+-> logische Verknüpfung der Tabellen
+-> vielleicht auch direkt alles als python-script
+(Einbettung in MCP-Server?)
+
+
+generell wichtig: Deltaabzug !!!
